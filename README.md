@@ -1,48 +1,64 @@
-<img src="assets/header.svg" width="100%" alt="jpgwapo — Senior Java Backend and Cloud Engineer. Spring Boot, AWS, Kafka and SQL.">
+<!-- Design inspiration: https://github.com/dhruvsarohaa -->
 
-[![Public repositories](assets/repos.svg)](https://github.com/jpgwapo?tab=repositories) [![GitHub activity](assets/activity.svg)](https://github.com/jpgwapo?tab=overview)
+<img src="./assets/header.svg" alt="jpgwapo · Senior Java Backend &amp; Cloud Engineer · Recent public commits" width="100%">
 
-## About me
+<p><a href="https://github.com/jpgwapo?tab=repositories"><img src="./assets/button-repos.svg" height="52" alt="repos"></a> &nbsp;<a href="https://github.com/jpgwapo?tab=stars"><img src="./assets/button-stars.svg" height="52" alt="stars"></a> &nbsp;<a href="https://github.com/jpgwapo"><img src="./assets/button-profile.svg" height="52" alt="profile"></a></p>
 
-I build REST APIs and event-driven services with Java and Spring Boot on AWS. I’ve spent 9+ years working with SQL, 8+ years developing REST APIs, 5+ years with Java and Spring Boot, and 4+ years with AWS.
+<br>
 
-I’m open to senior Java, backend engineering, AWS cloud engineering and technical lead roles.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-about-dark.svg">
+  <img src="./assets/section-about-light.svg" alt="about" width="100%">
+</picture>
 
-## Selected work
+<img src="./assets/about.svg" alt="Java and Spring Boot 5+ years, AWS 4+ years, REST APIs 8+ years, SQL 9+ years. Open to senior and technical lead roles." width="100%">
 
-<a href="https://github.com/jpgwapo/fullstack-ecommerce-platform"><img src="assets/commerce.svg" width="100%" alt="E-commerce platform — React, Laravel, MySQL and Python"></a>
+<br>
 
-A React storefront backed by Laravel and MySQL, with Python for sales analytics.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-selected-work-dark.svg">
+  <img src="./assets/section-selected-work-light.svg" alt="selected-work" width="100%">
+</picture>
 
-<a href="https://github.com/jpgwapo/mcp-knowledge-server"><img src="assets/knowledge.svg" width="100%" alt="MCP Knowledge Server — Python"></a>
+<a href="https://github.com/jpgwapo/WaterSortPuzzle"><img src="./assets/project-WaterSortPuzzle.svg" alt="Water Sort Puzzle — Sort colored water across glass tubes. A built-in solver suggests the next pour when you get stuck." width="100%"></a>
 
-A read-only server that lets an AI assistant query a local knowledge base. Sample documents make the demo reproducible.
+<p>
+<a href="https://github.com/jpgwapo/fullstack-ecommerce-platform"><img src="./assets/project-fullstack-ecommerce-platform.svg" alt="E-commerce Platform — React storefront with a Laravel API and Python sales analytics." width="32.6%"></a>
+<a href="https://github.com/jpgwapo/mcp-knowledge-server"><img src="./assets/project-mcp-knowledge-server.svg" alt="MCP Knowledge Server — Give an AI assistant read-only access to a local knowledge base." width="32.6%"></a>
+<a href="https://github.com/jpgwapo/bdo-inquiry-autofill"><img src="./assets/project-bdo-inquiry-autofill.svg" alt="Vehicle Inquiry Helper — Filter Hilux and Fortuner listings and autofill vehicle inquiries." width="32.6%"></a>
+</p>
 
-<a href="https://github.com/jpgwapo/WaterSortPuzzle"><img src="assets/water.svg" width="100%" alt="Water Sort Puzzle — SwiftUI for iOS"></a>
+<p>
+<a href="https://github.com/jpgwapo/xurpass"><img src="./assets/project-xurpass.svg" alt="Food Ordering API — Register, sign in and place orders through a tested Laravel API." width="32.6%"></a>
+<a href="https://github.com/jpgwapo/vamo"><img src="./assets/project-vamo.svg" alt="Wallet &amp; Transactions — Explore wallet and transaction workflows in a Docker environment." width="32.6%"></a>
+<a href="https://github.com/jpgwapo/castle_tech"><img src="./assets/project-castle_tech.svg" alt="Task Manager — Manage tasks and subtasks through their lifecycle after signing in." width="32.6%"></a>
+</p>
 
-An iOS puzzle game with 25 levels, animated glass tubes and a solver that suggests the next move.
+<br>
 
-## Tools I use
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-toolkit-dark.svg">
+  <img src="./assets/section-toolkit-light.svg" alt="toolkit" width="100%">
+</picture>
 
-| Area | Technologies |
-| --- | --- |
-| Backend | Java 8/17/21, Spring Boot 3/4, Spring Security, Spring Data JPA, Hibernate, REST APIs, microservices, Node.js, NestJS |
-| Event-driven systems | Apache Kafka, Confluent Cloud, IBM MQ, Apache Avro, Schema Registry |
-| Cloud and delivery | AWS, Amazon EKS, Amazon RDS, Amazon S3, Docker, Kubernetes, OpenShift, Rancher, Helm, Jenkins, GitHub Actions, GitLab CI/CD |
-| Data | PostgreSQL, Amazon Aurora, MySQL, SQL, Flyway |
-| Security | OAuth2, JWT, HashiCorp Vault, API Gateway, Kong, Apigee |
-| Observability | Grafana, Splunk, Jaeger |
-| Quality | JUnit 5, Mockito, SonarQube, SAST, Software Composition Analysis |
+<img src="./assets/stack.svg" alt="Java 8/17/21, Spring Boot, Spring Security, JPA, Hibernate, REST APIs, Kafka, Confluent Cloud, IBM MQ, Apache Avro, Schema Registry, AWS, EKS, RDS, S3, Docker, Kubernetes, Helm, Jenkins, GitHub Actions, PostgreSQL, Aurora, MySQL, SQL, Flyway, JUnit 5, Mockito, SonarQube, Grafana, Splunk, Jaeger" width="100%">
 
-<details>
-<summary>Earlier backend projects</summary>
+<p align="center"><img src="https://skillicons.dev/icons?i=java,spring,aws,kafka,docker,kubernetes,jenkins,githubactions,postgres,mysql,hibernate,nodejs,nestjs,php,laravel,react,vue,py,swift,git&amp;theme=dark&amp;perline=10" width="70%" alt="Development tools and languages"></p>
 
-- **[Food ordering API](https://github.com/jpgwapo/xurpass)** — Laravel endpoints for registration, authentication, and orders, with feature-test files.
-- **[Wallet and transaction application](https://github.com/jpgwapo/vamo)** — Laravel application with wallet and transaction workflows and Docker configuration.
-- **[Task management application](https://github.com/jpgwapo/castle_tech)** — Laravel and Vue application with task and subtask models, authentication, and task lifecycle workflows.
+<br>
 
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-activity-dark.svg">
+  <img src="./assets/section-activity-light.svg" alt="activity" width="100%">
+</picture>
 
-## Contact
+<img src="./assets/contributions.svg" alt="GitHub contributions over the last year" width="100%">
 
-[Find me on GitHub](https://github.com/jpgwapo). For recruitment enquiries, please use the contact details in my application.
+<p>
+<img src="./assets/stats.svg" alt="GitHub statistics" width="59.4%">
+<img src="./assets/languages.svg" alt="Top languages by bytes in public non-fork repositories" width="39.6%">
+</p>
+
+<br>
+
+<a href="https://github.com/jpgwapo"><img src="./assets/footer.svg" alt="github.com/jpgwapo" width="100%"></a>
