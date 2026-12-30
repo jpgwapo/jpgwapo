@@ -64,7 +64,7 @@ b+='<ellipse cx="600" cy="1012" rx="970" ry="400" fill="url(#planet)" stroke="#c
 b+=box(1,1,1198,650,'none',24,'#252331')+box(110,64,980,482,'#0e0e17',16,'#393747')+box(111,107,978,1,'#262433')+box(629,108,1,438,'#262433')
 for i,col in enumerate(['#ef5350','#e7aa32','#2ab756']):
     b+=box(128+i*20,79,12,12,col,6)
-b+=t(600,91,'jpgwapo — zsh',14,soft,anchor='middle')+cmd(154,156,'whoami')+title(151,224,'jpgwapo',59)+t(154,260,'Senior Java Backend & Cloud Engineer',19,soft,'sans')
+b+=t(600,91,'jpgwapo — zsh',14,soft,anchor='middle')+cmd(154,156,'whoami')+title(151,224,'jpgwapo',59)+t(154,260,'Senior Backend Engineer | Java, AWS & Applied AI',19,soft,'sans')
 b+=cmd(154,316,'cat now.txt')+t(154,348,'Building event-driven APIs on AWS',17)+cmd(154,400,'status')+box(154,422,10,10,'#4bc490',5)+t(174,432,'open to senior and lead roles',17)
 b+='<path transform="translate(151 452)" d="M4 0H14V5Q14 10 9 10Q4 10 4 5ZM4 2H0Q0 8 5 7M14 2H18Q18 8 13 7M9 10V14M4 14H14" fill="none" stroke="#f2c46d" stroke-width="1.5"/>'
 b+=t(174,465,'8+ years building REST APIs',17,'#f2c46d')+cmd(154,510,'')+'<g transform="translate(175 510)">'+cursor+'</g>'+cmd(666,156,'git log --oneline')
@@ -81,7 +81,7 @@ for key,label in [('about','about'),('selected-work','work'),('toolkit','toolkit
     for theme,fg,accent in [('dark',white,violet),('light','#242033','#6437c2')]:
         save('section-'+key+'-'+theme,1200,72,t(0,44,'~/',22,accent)+t(28,44,label,22,fg)+box(160,36,1040,1,'#716989'),False)
 b=t(45,54,'const jpgwapo = {',23,violet)
-for i,(k,v) in enumerate([('role','Senior Java Backend & Cloud Engineer'),('focus','REST APIs and event-driven systems'),('experience','Java & Spring Boot 5+ years, AWS 4+ years'),('openTo','Senior engineering and technical lead roles'),('data','9+ years working with SQL'),('messaging',['Kafka','IBM MQ','Avro']),('stack',['Java','Spring Boot','AWS','PostgreSQL'])]):
+for i,(k,v) in enumerate([('role','Senior Backend Engineer | Java, AWS & Applied AI'),('focus','Event-driven APIs and AI automation'),('experience','Java & Spring Boot 5+ years, AWS 4+ years'),('openTo','Senior engineering and technical lead roles'),('data','9+ years working with SQL'),('messaging',['Kafka','IBM MQ','Avro']),('stack',['Java','Spring Boot','AWS','PostgreSQL'])]):
     y=96+i*41
     b+=t(75,y,k+':',21,soft)+t(250,y,json.dumps(v)+',',21,'#cbb8ff')
 save('about',1200,418,b+t(45,385,'};',23,violet))
@@ -159,8 +159,30 @@ def link(url,img):
 def project(i):
     slug,name,kind,desc,tags=projects[i]
     return link('/'+slug,pic('project-'+slug,name+' — '+desc,'32.6%' if i else '100%'))
-parts=[pic('header','jpgwapo · Senior Java Backend & Cloud Engineer · Recent public commits'),
+parts=[pic('header','jpgwapo · Senior Backend Engineer | Java, AWS & Applied AI · Recent public commits'),
 section('about'),pic('about','Java and Spring Boot 5+ years, AWS 4+ years, REST APIs 8+ years, SQL 9+ years. Open to senior and technical lead roles.'),
+'''## AI & Intelligent Automation
+
+I build tools that let AI assistants search local documents and turn business data into reports and follow-up actions.
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol/AD8AFF" width="36" alt="MCP"> &nbsp;
+  <img src="https://cdn.simpleicons.org/python/3776AB" width="36" alt="Python"> &nbsp;
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="36" alt="n8n">
+</p>
+
+### Featured AI projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [MCP Knowledge Server](https://github.com/jpgwapo/mcp-knowledge-server) | Gives an AI assistant read-only access to a local knowledge base. Includes sample documents for a reproducible demo. | Python, MCP |
+| [AI Automation Workflows](https://github.com/jpgwapo/n8n-automation-workflows) | Scores new HubSpot leads and suggests follow-up actions. A second workflow turns field notes into client reports. | n8n, DeepSeek, webhooks |
+
+### Currently exploring
+
+- Connecting Spring Boot services to local models with Spring AI and Ollama
+- Retrieving relevant document passages with embeddings and pgvector for retrieval-augmented generation (RAG)
+- Coordinating multiple AI agents for document processing and business workflows''',
 section('selected-work'),project(0)]
 for start in [1,4]:
     parts.append('<p>\n'+'\n'.join(project(i) for i in range(start,start+3))+'\n</p>')

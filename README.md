@@ -1,6 +1,6 @@
 <!-- Design inspiration: https://github.com/dhruvsarohaa -->
 
-<img src="./assets/header.svg" alt="jpgwapo · Senior Java Backend &amp; Cloud Engineer · Recent public commits" width="100%">
+<img src="./assets/header.svg" alt="jpgwapo · Senior Backend Engineer | Java, AWS &amp; Applied AI · Recent public commits" width="100%">
 
 <br>
 
@@ -10,6 +10,29 @@
 </picture>
 
 <img src="./assets/about.svg" alt="Java and Spring Boot 5+ years, AWS 4+ years, REST APIs 8+ years, SQL 9+ years. Open to senior and technical lead roles." width="100%">
+
+## AI & Intelligent Automation
+
+I build tools that let AI assistants search local documents and turn business data into reports and follow-up actions.
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol/AD8AFF" width="36" alt="MCP"> &nbsp;
+  <img src="https://cdn.simpleicons.org/python/3776AB" width="36" alt="Python"> &nbsp;
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="36" alt="n8n">
+</p>
+
+### Featured AI projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [MCP Knowledge Server](https://github.com/jpgwapo/mcp-knowledge-server) | Gives an AI assistant read-only access to a local knowledge base. Includes sample documents for a reproducible demo. | Python, MCP |
+| [AI Automation Workflows](https://github.com/jpgwapo/n8n-automation-workflows) | Scores new HubSpot leads and suggests follow-up actions. A second workflow turns field notes into client reports. | n8n, DeepSeek, webhooks |
+
+### Currently exploring
+
+- Connecting Spring Boot services to local models with Spring AI and Ollama
+- Retrieving relevant document passages with embeddings and pgvector for retrieval-augmented generation (RAG)
+- Coordinating multiple AI agents for document processing and business workflows
 
 <br>
 
