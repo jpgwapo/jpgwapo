@@ -2,8 +2,6 @@
 
 <img src="./assets/header.svg" alt="jpgwapo · Senior Java Backend &amp; Cloud Engineer · Recent public commits" width="100%">
 
-<p><a href="https://github.com/jpgwapo?tab=repositories"><img src="./assets/button-repos.svg" height="52" alt="repos"></a> &nbsp;<a href="https://github.com/jpgwapo?tab=stars"><img src="./assets/button-stars.svg" height="52" alt="stars"></a> &nbsp;<a href="https://github.com/jpgwapo"><img src="./assets/button-profile.svg" height="52" alt="profile"></a></p>
-
 <br>
 
 <picture>

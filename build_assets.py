@@ -48,16 +48,31 @@ def sky(h):
 def cmd(x,y,s):
     return t(x,y,'>',17,violet)+''.join(f'<g class="reveal" style="animation-delay:{i*.065}s">'+t(x+22+i*10.3,y,a,17)+'</g>' for i,a in enumerate(s))
 cursor='<g class="cursor">'+box(0,-15,10,19,violet,0)+'</g>'
-b=sky(652)+box(110,64,980,482,stroke='#736096')+box(111,109,978,1,line)+box(629,128,1,381,line)
-for i,col in enumerate(['#ff6460','#ffc453','#49d384']):
-    b+=box(136+i*22,81,12,12,col,6)
-b+=t(541,92,'jpgwapo — zsh',14,soft)+cmd(154,156,'whoami')+title(151,224,'jpgwapo',59)+t(154,260,'Senior Java Backend & Cloud Engineer',19,soft,'sans')
-b+=cmd(154,316,'cat now.txt')+t(154,348,'Building event-driven APIs on AWS',17)+cmd(154,400,'status')+t(154,432,'● Open to senior and lead roles',17,'#61d6aa')+t(154,465,'★ 8+ years building REST APIs',17,'#f2c46d')+cmd(154,510,'')+'<g transform="translate(177 510)">'+cursor+'</g>'+cmd(666,156,'git log --oneline')
+import random
+rng=random.Random(42)
+b="""<defs>
+<radialGradient id="halo" cx=".5" cy="1.03" r=".63" gradientTransform="translate(0 .67) scale(1 .35)">
+<stop stop-color="#e5dcff"/><stop offset=".27" stop-color="#8067cd"/><stop offset=".6" stop-color="#23194e"/><stop offset="1" stop-color="#08070d"/></radialGradient>
+<radialGradient id="light"><stop stop-color="#2a2539"/><stop offset="1" stop-color="#08070d" stop-opacity="0"/></radialGradient>
+<radialGradient id="planet" cx=".5" cy="0" r=".5"><stop stop-color="#ac96ed"/><stop offset=".6" stop-color="#382965"/><stop offset="1" stop-color="#161031"/></radialGradient>
+<clipPath id="frame"><rect width="1200" height="652" rx="24"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1200" height="652" fill="url(#halo)"/>
+<circle cx="600" cy="48" r="184" fill="url(#light)"/>"""
+for _ in range(190):
+    b+=f'<circle cx="{rng.randrange(1200)}" cy="{rng.randrange(510)}" r="{rng.uniform(.35,1):.2f}" fill="#b5a8d9" opacity=".65"/>'
+b+='<ellipse cx="600" cy="1012" rx="970" ry="400" fill="url(#planet)" stroke="#cec4f2"/></g>'
+b+=box(1,1,1198,650,'none',24,'#252331')+box(110,64,980,482,'#0e0e17',16,'#393747')+box(111,107,978,1,'#262433')+box(629,108,1,438,'#262433')
+for i,col in enumerate(['#ef5350','#e7aa32','#2ab756']):
+    b+=box(128+i*20,79,12,12,col,6)
+b+=t(600,91,'jpgwapo — zsh',14,soft,anchor='middle')+cmd(154,156,'whoami')+title(151,224,'jpgwapo',59)+t(154,260,'Senior Java Backend & Cloud Engineer',19,soft,'sans')
+b+=cmd(154,316,'cat now.txt')+t(154,348,'Building event-driven APIs on AWS',17)+cmd(154,400,'status')+box(154,422,10,10,'#4bc490',5)+t(174,432,'open to senior and lead roles',17)
+b+='<path transform="translate(151 452)" d="M4 0H14V5Q14 10 9 10Q4 10 4 5ZM4 2H0Q0 8 5 7M14 2H18Q18 8 13 7M9 10V14M4 14H14" fill="none" stroke="#f2c46d" stroke-width="1.5"/>'
+b+=t(174,465,'8+ years building REST APIs',17,'#f2c46d')+cmd(154,510,'')+'<g transform="translate(175 510)">'+cursor+'</g>'+cmd(666,156,'git log --oneline')
 seen=set()
 for stamp,repo,sha,msg in sorted(history,reverse=True):
     if msg in seen: continue
-    y=205+65*len(seen)
-    b+=t(666,y,sha,14,violet)+t(754,y,repo[:34],15,soft)+t(666,y+24,textwrap.shorten(msg,41,placeholder='…'),15)
+    y=208+56*len(seen)
+    b+=t(666,y,sha[:7],15,violet)+t(739,y,msg if len(msg)<=30 else msg[:29]+'…',16)+t(739,y+21,repo[:36],13,'#9893b1')
     seen.add(msg)
     if len(seen)==5: break
 save('header',1200,652,b,False)
@@ -65,8 +80,6 @@ save('footer',1200,160,sky(160)+cmd(48,74,'exit')+'<g transform="translate(115 7
 for key,label in [('about','about'),('selected-work','work'),('toolkit','toolkit'),('activity','activity')]:
     for theme,fg,accent in [('dark',white,violet),('light','#242033','#6437c2')]:
         save('section-'+key+'-'+theme,1200,72,t(0,44,'~/',22,accent)+t(28,44,label,22,fg)+box(160,36,1040,1,'#716989'),False)
-for i,(key,label) in enumerate([('repos','Projects'),('stars','Stars'),('profile','GitHub')]):
-    save('button-'+key,176,52,box(1,1,174,50,'#633bd0' if not i else '#151121',13,line)+title(26,33,label,18)+t(132,34,'↗',22),False)
 b=t(45,54,'const jpgwapo = {',23,violet)
 for i,(k,v) in enumerate([('role','Senior Java Backend & Cloud Engineer'),('focus','REST APIs and event-driven systems'),('experience','Java & Spring Boot 5+ years, AWS 4+ years'),('openTo','Senior engineering and technical lead roles'),('data','9+ years working with SQL'),('messaging',['Kafka','IBM MQ','Avro']),('stack',['Java','Spring Boot','AWS','PostgreSQL'])]):
     y=96+i*41
@@ -147,7 +160,6 @@ def project(i):
     slug,name,kind,desc,tags=projects[i]
     return link('/'+slug,pic('project-'+slug,name+' — '+desc,'32.6%' if i else '100%'))
 parts=[pic('header','jpgwapo · Senior Java Backend & Cloud Engineer · Recent public commits'),
-'<p>'+' &nbsp;'.join(link(url,f'<img src="./assets/button-{key}.svg" height="52" alt="{key}">') for key,url in [('repos','?tab=repositories'),('stars','?tab=stars'),('profile','')])+'</p>',
 section('about'),pic('about','Java and Spring Boot 5+ years, AWS 4+ years, REST APIs 8+ years, SQL 9+ years. Open to senior and technical lead roles.'),
 section('selected-work'),project(0)]
 for start in [1,4]:
